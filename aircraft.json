@@ -78,23 +78,7 @@
       -0.6,
       0
      ]
-    }
-   },
-   {
-    "name": "fuselage",
-    "type": "none",
-    "parent": "root",
-    "position": [
-     0,
-     0,
-     0
-    ],
-    "rotation": [
-     90,
-     0,
-     0
-    ],
-    "forceZup": true,
+    },
     "model": "typhoon.glb"
    },
    {
@@ -791,7 +775,6 @@
    {
     "name": "canardLeftViz",
     "type": "none",
-    "parent": "fuselage",
     "node": "canardLeft",
     "animations": [
      {
@@ -829,7 +812,6 @@
    {
     "name": "canardRightViz",
     "type": "none",
-    "parent": "fuselage",
     "node": "canardRight",
     "animations": [
      {
@@ -867,7 +849,6 @@
    {
     "name": "rudderViz",
     "type": "none",
-    "parent": "fuselage",
     "node": "rudder",
     "animations": [
      {
@@ -883,7 +864,6 @@
    {
     "name": "canopyViz",
     "type": "none",
-    "parent": "fuselage",
     "node": "canopy",
     "animations": [
      {
@@ -897,7 +877,6 @@
    {
     "name": "gearDownViz",
     "type": "none",
-    "parent": "fuselage",
     "node": "gearDown",
     "animations": [
      {
@@ -910,7 +889,6 @@
    {
     "name": "gearUpViz",
     "type": "none",
-    "parent": "fuselage",
     "node": "gearUp",
     "animations": [
      {
@@ -923,7 +901,6 @@
    {
     "name": "flameLeftViz",
     "type": "none",
-    "parent": "fuselage",
     "node": "flameLeft",
     "animations": [
      {
@@ -936,7 +913,6 @@
    {
     "name": "flameRightViz",
     "type": "none",
-    "parent": "fuselage",
     "node": "flameRight",
     "animations": [
      {
