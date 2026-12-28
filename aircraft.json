@@ -70,7 +70,7 @@
         "position": [0, 0, 0],
         "rotation": [90, 0, 0],
         "forceZup": true,
-        "model": "animated_euro_1.glb"
+        "model": "animated_euro_2.glb"
       },
       {
         "name": "body",
