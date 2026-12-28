@@ -439,7 +439,7 @@
         "parent": "fuselage",
         "node": "flightStick",
         "animations": [
-          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": -18 },
+          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": 18 },
           { "type": "rotate", "axis": "Z", "value": "roll", "ratio": -18 }
         ]
       },
@@ -449,25 +449,25 @@
         "parent": "fuselage",
         "node": "throttleLever",
         "animations": [
-          { "type": "rotate", "axis": "X", "value": "throttle", "valueRamp": [-18, 18] }
+          { "type": "rotate", "axis": "X", "value": "throttle", "ratio": -32, "offset": 16 }
         ]
       },
       {
-        "name": "mfdAttitudeRollViz",
+        "name": "adiBallRollViz",
         "type": "none",
         "parent": "fuselage",
-        "node": "mfdAttitudeRoll",
+        "node": "adiBallRoll",
         "animations": [
           { "type": "rotate", "axis": "Z", "value": "aroll", "ratio": 1 }
         ]
       },
       {
-        "name": "mfdAttitudePitchViz",
+        "name": "adiBallPitchViz",
         "type": "none",
         "parent": "fuselage",
-        "node": "mfdAttitudePitch",
+        "node": "adiBallPitch",
         "animations": [
-          { "type": "translate", "axis": "Y", "value": "atilt", "ratio": 0.0005, "fmin": -0.018, "fmax": 0.018 }
+          { "type": "rotate", "axis": "X", "value": "atilt", "ratio": 1 }
         ]
       },
       {
@@ -476,7 +476,7 @@
         "parent": "fuselage",
         "node": "mfdAirspeedNeedle",
         "animations": [
-          { "type": "rotate", "axis": "Z", "value": "kias", "ratio": -0.27, "fmin": -270, "fmax": 0 }
+          { "type": "rotate", "axis": "Z", "value": "kias", "ratio": -0.33, "fmin": -330, "fmax": 0 }
         ]
       },
       {
@@ -521,7 +521,7 @@
         "parent": "fuselage",
         "node": "mfdRpmLeftNeedle",
         "animations": [
-          { "type": "rotate", "axis": "Z", "value": "rpm", "ratio": -0.027, "offset": 27, "fmin": -270, "fmax": 0 }
+          { "type": "rotate", "axis": "Z", "value": "rpm", "ratio": -0.027, "fmin": -270, "fmax": 0 }
         ]
       },
       {
@@ -530,7 +530,7 @@
         "parent": "fuselage",
         "node": "mfdRpmRightNeedle",
         "animations": [
-          { "type": "rotate", "axis": "Z", "value": "rpm", "ratio": -0.027, "offset": 27, "fmin": -270, "fmax": 0 }
+          { "type": "rotate", "axis": "Z", "value": "rpm", "ratio": -0.027, "fmin": -270, "fmax": 0 }
         ]
       },
       {
