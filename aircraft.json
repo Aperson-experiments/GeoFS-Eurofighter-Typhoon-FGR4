@@ -439,7 +439,7 @@
         "parent": "fuselage",
         "node": "noseGear",
         "animations": [
-          { "type": "rotate", "axis": "X", "value": "gearPosition", "ratio": 90 },
+          { "type": "rotate", "axis": "X", "value": "gearPosition", "valueRamp": [0, 48, 95, 95] },
           { "type": "show", "value": "gearPosition", "lt": 0.98 }
         ]
       },
@@ -449,7 +449,18 @@
         "parent": "fuselage",
         "node": "leftGear",
         "animations": [
-          { "type": "rotate", "axis": "Y", "value": "gearPosition", "ratio": 90 },
+          { "type": "rotate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -44, -88, -88] },
+          { "type": "show", "value": "gearPosition", "lt": 0.98 }
+        ]
+      },
+      {
+        "name": "leftWheelViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "leftWheel",
+        "animations": [
+          { "type": "translate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, 0.10, 0.22, 0.22] },
+          { "type": "rotate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, 4, 8, 8] },
           { "type": "show", "value": "gearPosition", "lt": 0.98 }
         ]
       },
@@ -459,7 +470,48 @@
         "parent": "fuselage",
         "node": "rightGear",
         "animations": [
-          { "type": "rotate", "axis": "Y", "value": "gearPosition", "ratio": -90 },
+          { "type": "rotate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, 44, 88, 88] },
+          { "type": "show", "value": "gearPosition", "lt": 0.98 }
+        ]
+      },
+      {
+        "name": "rightWheelViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "rightWheel",
+        "animations": [
+          { "type": "translate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, 0.10, 0.22, 0.22] },
+          { "type": "rotate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -4, -8, -8] },
+          { "type": "show", "value": "gearPosition", "lt": 0.98 }
+        ]
+      },
+      {
+        "name": "noseDoorViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "noseDoor",
+        "animations": [
+          { "type": "rotate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, 0, 0, -90] },
+          { "type": "show", "value": "gearPosition", "lt": 0.98 }
+        ]
+      },
+      {
+        "name": "leftDoorViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "leftDoor",
+        "animations": [
+          { "type": "rotate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, 0, 0, 90] },
+          { "type": "show", "value": "gearPosition", "lt": 0.98 }
+        ]
+      },
+      {
+        "name": "rightDoorViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "rightDoor",
+        "animations": [
+          { "type": "rotate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, 0, 0, -90] },
           { "type": "show", "value": "gearPosition", "lt": 0.98 }
         ]
       },
