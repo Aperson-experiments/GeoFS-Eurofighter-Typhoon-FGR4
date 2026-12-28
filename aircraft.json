@@ -434,6 +434,34 @@
         ]
       },
       {
+        "name": "flightStickViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "flightStick",
+        "animations": [
+          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": -18 },
+          { "type": "rotate", "axis": "Z", "value": "roll", "ratio": -18 }
+        ]
+      },
+      {
+        "name": "throttleLeverViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "throttleLever",
+        "animations": [
+          { "type": "rotate", "axis": "X", "value": "throttle", "valueRamp": [-18, 18] }
+        ]
+      },
+      {
+        "name": "aoaNeedleViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "aoaNeedle",
+        "animations": [
+          { "type": "rotate", "axis": "Z", "value": "aoa", "ratio": -4.5, "fmin": -145, "fmax": 35 }
+        ]
+      },
+      {
         "name": "noseGearViz",
         "type": "none",
         "parent": "fuselage",
