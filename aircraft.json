@@ -70,7 +70,7 @@
         "position": [0, 0, 0],
         "rotation": [90, 0, 0],
         "forceZup": true,
-        "model": "animated_euro_3.glb"
+        "model": "animated_euro_4.glb"
       },
       {
         "name": "body",
@@ -421,7 +421,7 @@
         "parent": "fuselage",
         "node": "airbrake",
         "animations": [
-          { "type": "rotate", "axis": "X", "value": "airbrakesPosition", "ratio": 52 }
+          { "type": "rotate", "axis": "X", "value": "airbrakesPosition", "ratio": 50 }
         ]
       },
       {
@@ -430,9 +430,9 @@
         "parent": "fuselage",
         "node": "flaperonInLeft",
         "animations": [
-          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": 20, "fmin": -25, "fmax": 25 },
+          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": 20, "fmin": -24, "fmax": 24 },
           { "type": "rotate", "axis": "X", "value": "roll", "ratio": -14, "fmin": -20, "fmax": 20 },
-          { "type": "rotate", "axis": "X", "value": "flapsPosition", "ratio": -18 }
+          { "type": "rotate", "axis": "X", "value": "flapsPositionRatio", "ratio": -22 }
         ]
       },
       {
@@ -441,9 +441,9 @@
         "parent": "fuselage",
         "node": "flaperonOutLeft",
         "animations": [
-          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": 20, "fmin": -25, "fmax": 25 },
-          { "type": "rotate", "axis": "X", "value": "roll", "ratio": -22, "fmin": -25, "fmax": 25 },
-          { "type": "rotate", "axis": "X", "value": "flapsPosition", "ratio": -14 }
+          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": 20, "fmin": -24, "fmax": 24 },
+          { "type": "rotate", "axis": "X", "value": "roll", "ratio": -22, "fmin": -24, "fmax": 24 },
+          { "type": "rotate", "axis": "X", "value": "flapsPositionRatio", "ratio": -16 }
         ]
       },
       {
@@ -452,9 +452,9 @@
         "parent": "fuselage",
         "node": "flaperonInRight",
         "animations": [
-          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": 20, "fmin": -25, "fmax": 25 },
+          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": 20, "fmin": -24, "fmax": 24 },
           { "type": "rotate", "axis": "X", "value": "roll", "ratio": 14, "fmin": -20, "fmax": 20 },
-          { "type": "rotate", "axis": "X", "value": "flapsPosition", "ratio": -18 }
+          { "type": "rotate", "axis": "X", "value": "flapsPositionRatio", "ratio": -22 }
         ]
       },
       {
@@ -463,9 +463,9 @@
         "parent": "fuselage",
         "node": "flaperonOutRight",
         "animations": [
-          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": 20, "fmin": -25, "fmax": 25 },
-          { "type": "rotate", "axis": "X", "value": "roll", "ratio": 22, "fmin": -25, "fmax": 25 },
-          { "type": "rotate", "axis": "X", "value": "flapsPosition", "ratio": -14 }
+          { "type": "rotate", "axis": "X", "value": "pitch", "ratio": 20, "fmin": -24, "fmax": 24 },
+          { "type": "rotate", "axis": "X", "value": "roll", "ratio": 22, "fmin": -24, "fmax": 24 },
+          { "type": "rotate", "axis": "X", "value": "flapsPositionRatio", "ratio": -16 }
         ]
       },
       {
