@@ -449,7 +449,7 @@
         "parent": "fuselage",
         "node": "throttleLever",
         "animations": [
-          { "type": "rotate", "axis": "X", "value": "throttle", "ratio": -32, "offset": 16 }
+          { "type": "rotate", "axis": "X", "value": "throttle", "valueRamp": [-22, 22] }
         ]
       },
       {
