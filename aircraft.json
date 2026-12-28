@@ -453,12 +453,84 @@
         ]
       },
       {
-        "name": "aoaNeedleViz",
+        "name": "mfdAttitudeRollViz",
         "type": "none",
         "parent": "fuselage",
-        "node": "aoaNeedle",
+        "node": "mfdAttitudeRoll",
         "animations": [
-          { "type": "rotate", "axis": "Z", "value": "aoa", "ratio": -4.5, "fmin": -145, "fmax": 35 }
+          { "type": "rotate", "axis": "Z", "value": "aroll", "ratio": 1 }
+        ]
+      },
+      {
+        "name": "mfdAttitudePitchViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "mfdAttitudePitch",
+        "animations": [
+          { "type": "translate", "axis": "Y", "value": "atilt", "ratio": 0.0005, "fmin": -0.018, "fmax": 0.018 }
+        ]
+      },
+      {
+        "name": "mfdAirspeedNeedleViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "mfdAirspeedNeedle",
+        "animations": [
+          { "type": "rotate", "axis": "Z", "value": "kias", "ratio": -0.27, "fmin": -270, "fmax": 0 }
+        ]
+      },
+      {
+        "name": "mfdCompassRoseViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "mfdCompassRose",
+        "animations": [
+          { "type": "rotate", "axis": "Z", "value": "heading360", "ratio": 1 }
+        ]
+      },
+      {
+        "name": "mfdAltNeedle100Viz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "mfdAltNeedle100",
+        "animations": [
+          { "type": "rotate", "axis": "Z", "value": "altitude", "ratio": -0.36 }
+        ]
+      },
+      {
+        "name": "mfdAltNeedle1000Viz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "mfdAltNeedle1000",
+        "animations": [
+          { "type": "rotate", "axis": "Z", "value": "altitude", "ratio": -0.036 }
+        ]
+      },
+      {
+        "name": "mfdVarioNeedleViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "mfdVarioNeedle",
+        "animations": [
+          { "type": "rotate", "axis": "Z", "value": "climbrate", "ratio": -0.025, "fmin": -150, "fmax": 150 }
+        ]
+      },
+      {
+        "name": "mfdRpmLeftNeedleViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "mfdRpmLeftNeedle",
+        "animations": [
+          { "type": "rotate", "axis": "Z", "value": "rpm", "ratio": -0.027, "offset": 27, "fmin": -270, "fmax": 0 }
+        ]
+      },
+      {
+        "name": "mfdRpmRightNeedleViz",
+        "type": "none",
+        "parent": "fuselage",
+        "node": "mfdRpmRightNeedle",
+        "animations": [
+          { "type": "rotate", "axis": "Z", "value": "rpm", "ratio": -0.027, "offset": 27, "fmin": -270, "fmax": 0 }
         ]
       },
       {
