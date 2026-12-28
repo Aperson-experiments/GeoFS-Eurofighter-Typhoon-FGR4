@@ -439,8 +439,8 @@
         "parent": "fuselage",
         "node": "noseGear",
         "animations": [
-          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.13, -0.26, -0.26] },
-          { "type": "rotate", "axis": "X", "value": "gearPosition", "valueRamp": [0, 49, 98, 98] }
+          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.18, -0.36, -0.36] },
+          { "type": "rotate", "axis": "X", "value": "gearPosition", "valueRamp": [0, 52, 104, 104] }
         ]
       },
       {
@@ -449,8 +449,8 @@
         "parent": "fuselage",
         "node": "noseBrace",
         "animations": [
-          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.08, -0.16, -0.16] },
-          { "type": "rotate", "axis": "X", "value": "gearPosition", "valueRamp": [0, -11, -22, -22] }
+          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.11, -0.22, -0.22] },
+          { "type": "rotate", "axis": "X", "value": "gearPosition", "valueRamp": [0, -13, -26, -26] }
         ]
       },
       {
@@ -459,8 +459,8 @@
         "parent": "fuselage",
         "node": "leftGear",
         "animations": [
-          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.10, -0.20, -0.20] },
-          { "type": "rotate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, 46, 92, 92] }
+          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.14, -0.28, -0.28] },
+          { "type": "rotate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, 50, 100, 100] }
         ]
       },
       {
@@ -469,8 +469,8 @@
         "parent": "fuselage",
         "node": "leftWheel",
         "animations": [
-          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.11, -0.22, -0.22] },
-          { "type": "rotate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, 3, 6, 6] }
+          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.14, -0.28, -0.28] },
+          { "type": "rotate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, 4, 8, 8] }
         ]
       },
       {
@@ -497,8 +497,8 @@
         "parent": "fuselage",
         "node": "rightGear",
         "animations": [
-          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.10, -0.20, -0.20] },
-          { "type": "rotate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, -46, -92, -92] }
+          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.14, -0.28, -0.28] },
+          { "type": "rotate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, -50, -100, -100] }
         ]
       },
       {
@@ -507,8 +507,8 @@
         "parent": "fuselage",
         "node": "rightWheel",
         "animations": [
-          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.11, -0.22, -0.22] },
-          { "type": "rotate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, -3, -6, -6] }
+          { "type": "translate", "axis": "Y", "value": "gearPosition", "valueRamp": [0, -0.14, -0.28, -0.28] },
+          { "type": "rotate", "axis": "Z", "value": "gearPosition", "valueRamp": [0, -4, -8, -8] }
         ]
       },
       {
