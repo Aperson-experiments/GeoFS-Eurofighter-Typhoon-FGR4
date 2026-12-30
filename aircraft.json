@@ -7,10 +7,10 @@
    0.2
   ],
   "dragFactor": 0.7,
-  "gearTravelTime": 5,
+  "gearTravelTime": 7,
   "flapsTravelTime": 1,
   "flapsSteps": 2,
-  "airbrakesTravelTime": 1,
+  "airbrakesTravelTime": 2,
   "optionalAnimatedPartTravelTime": 2,
   "accessoriesTravelTime": 1,
   "cockpitShadowMapMaxDistance": 50,
@@ -796,7 +796,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "accessoriesPosition",
-      "ratio": -65
+      "ratio": -48.5
      },
      {
       "type": "rotate",
@@ -813,8 +813,8 @@
     "collisionPoints": [
      [
       0,
-      -1.5,
-      0
+      -2.1,
+      0.11
      ]
     ]
    },
@@ -894,7 +894,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "flapsPosition",
-      "ratio": -10
+      "ratio": -7.5
      },
      {
       "type": "rotate",
@@ -932,7 +932,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "flapsPosition",
-      "ratio": -10
+      "ratio": -7.5
      },
      {
       "type": "rotate",
@@ -958,7 +958,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "airbrakesPosition",
-      "ratio": 50
+      "ratio": 58
      }
     ]
    },
@@ -988,7 +988,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "flapsPosition",
-      "ratio": -11
+      "ratio": -12.5
      }
     ]
    },
@@ -1018,7 +1018,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "flapsPosition",
-      "ratio": -8
+      "ratio": -12.5
      }
     ]
    },
@@ -1048,7 +1048,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "flapsPosition",
-      "ratio": -11
+      "ratio": -12.5
      }
     ]
    },
@@ -1078,7 +1078,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "flapsPosition",
-      "ratio": -8
+      "ratio": -12.5
      }
     ]
    },
@@ -1142,7 +1142,17 @@
       "type": "rotate",
       "axis": "X",
       "value": "gearPosition",
-      "ratio": 110
+      "valueRamp": [
+       0.0,
+       55.0,
+       110.0,
+       110.0
+      ]
+     },
+     {
+      "type": "show",
+      "value": "gearPosition",
+      "lt": 0.99
      }
     ]
    },
@@ -1156,7 +1166,17 @@
       "type": "rotate",
       "axis": "Z",
       "value": "gearPosition",
-      "ratio": 85
+      "valueRamp": [
+       0.0,
+       42.5,
+       85.0,
+       85.0
+      ]
+     },
+     {
+      "type": "show",
+      "value": "gearPosition",
+      "lt": 0.99
      }
     ]
    },
@@ -1170,7 +1190,17 @@
       "type": "rotate",
       "axis": "Z",
       "value": "gearPosition",
-      "ratio": -85
+      "valueRamp": [
+       0.0,
+       -42.5,
+       -85.0,
+       -85.0
+      ]
+     },
+     {
+      "type": "show",
+      "value": "gearPosition",
+      "lt": 0.99
      }
     ]
    },
@@ -1183,8 +1213,13 @@
      {
       "type": "rotate",
       "axis": "Z",
-      "value": "invGearPosition",
-      "ratio": 90
+      "value": "gearPosition",
+      "valueRamp": [
+       90.0,
+       90.0,
+       90.0,
+       0.0
+      ]
      }
     ]
    },
@@ -1226,7 +1261,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "accessoriesPosition",
-      "ratio": -65
+      "ratio": -48.5
      },
      {
       "type": "rotate",
@@ -1247,8 +1282,13 @@
      {
       "type": "rotate",
       "axis": "Z",
-      "value": "invGearPosition",
-      "ratio": -93
+      "value": "gearPosition",
+      "valueRamp": [
+       -93.0,
+       -46.5,
+       0.0,
+       0.0
+      ]
      }
     ]
    },
@@ -1261,8 +1301,13 @@
      {
       "type": "rotate",
       "axis": "Z",
-      "value": "invGearPosition",
-      "ratio": 93
+      "value": "gearPosition",
+      "valueRamp": [
+       93.0,
+       46.5,
+       0.0,
+       0.0
+      ]
      }
     ]
    },
@@ -1275,8 +1320,13 @@
      {
       "type": "rotate",
       "axis": "Z",
-      "value": "invGearPosition",
-      "ratio": 79
+      "value": "gearPosition",
+      "valueRamp": [
+       79.0,
+       79.0,
+       79.0,
+       0.0
+      ]
      }
     ]
    },
@@ -1289,8 +1339,13 @@
      {
       "type": "rotate",
       "axis": "Z",
-      "value": "invGearPosition",
-      "ratio": -79
+      "value": "gearPosition",
+      "valueRamp": [
+       -79.0,
+       -79.0,
+       -79.0,
+       0.0
+      ]
      }
     ]
    },
@@ -1304,6 +1359,268 @@
       "type": "show",
       "value": "rpm",
       "gt": 9500
+     }
+    ]
+   },
+   {
+    "name": "airbrakeJackViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "airbrakeJack",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "X",
+      "value": "airbrakesPosition",
+      "valueRamp": [
+       0.0,
+       25.91,
+       52.04,
+       76.78
+      ]
+     }
+    ]
+   },
+   {
+    "name": "airbrakeRodViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "airbrakeRod",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "X",
+      "value": "airbrakesPosition",
+      "valueRamp": [
+       0.0,
+       6.58,
+       13.38,
+       18.78
+      ]
+     }
+    ]
+   },
+   {
+    "name": "throttleViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "throttle",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "X",
+      "value": "throttle",
+      "ratio": 32,
+      "fmin": 0,
+      "fmax": 32
+     }
+    ]
+   },
+   {
+    "name": "gearGreensViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "gearGreens",
+    "animations": [
+     {
+      "type": "show",
+      "value": "gearPosition",
+      "lt": 0.02
+     }
+    ]
+   },
+   {
+    "name": "hookLightViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "hookLight",
+    "animations": [
+     {
+      "type": "show",
+      "value": "accessoriesPosition",
+      "gt": 0.5
+     }
+    ]
+   },
+   {
+    "name": "needleSpeedViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "needleSpeed",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "kias",
+      "ratio": -0.375,
+      "fmin": -300,
+      "fmax": 0
+     }
+    ]
+   },
+   {
+    "name": "needleAlt100Viz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "needleAlt100",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "altitude",
+      "ratio": -0.36
+     }
+    ]
+   },
+   {
+    "name": "needleAlt1000Viz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "needleAlt1000",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "altitude",
+      "ratio": -0.036
+     }
+    ]
+   },
+   {
+    "name": "needleAoAViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "needleAoA",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "aoa",
+      "ratio": -6,
+      "fmin": -180,
+      "fmax": 60
+     }
+    ]
+   },
+   {
+    "name": "needleClimbViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "needleClimb",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "climbrate",
+      "ratio": -0.025,
+      "fmin": -150,
+      "fmax": 150
+     }
+    ]
+   },
+   {
+    "name": "needleNL1Viz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "needleNL1",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "rpm",
+      "ratio": -0.027,
+      "fmin": -270,
+      "fmax": 0
+     }
+    ]
+   },
+   {
+    "name": "needleNL2Viz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "needleNL2",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "rpm",
+      "ratio": -0.027,
+      "fmin": -270,
+      "fmax": 0
+     }
+    ]
+   },
+   {
+    "name": "needleTBT1Viz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "needleTBT1",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "rpm",
+      "ratio": -0.0225,
+      "fmin": -270,
+      "fmax": 0
+     }
+    ]
+   },
+   {
+    "name": "needleTBT2Viz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "needleTBT2",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "rpm",
+      "ratio": -0.0225,
+      "fmin": -270,
+      "fmax": 0
+     }
+    ]
+   },
+   {
+    "name": "compassRoseViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "compassRose",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "heading360",
+      "ratio": 1
+     }
+    ]
+   },
+   {
+    "name": "ballRollViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "ballRoll",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "Z",
+      "value": "aroll",
+      "ratio": 1
+     }
+    ]
+   },
+   {
+    "name": "ballPitchViz",
+    "type": "none",
+    "parent": "fuselage",
+    "node": "ballPitch",
+    "animations": [
+     {
+      "type": "rotate",
+      "axis": "X",
+      "value": "atilt",
+      "ratio": 1
      }
     ]
    }
