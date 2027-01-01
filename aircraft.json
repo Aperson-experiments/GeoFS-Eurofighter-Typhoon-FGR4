@@ -1125,7 +1125,7 @@
       "type": "rotate",
       "axis": "X",
       "value": "pitch",
-      "ratio": 18
+      "ratio": -18
      },
      {
       "type": "rotate",
