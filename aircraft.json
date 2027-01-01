@@ -17,7 +17,7 @@
   "accessoriesTravelTime": 1,
   "cockpitShadowMapMaxDistance": 50,
   "motionSensitivity": 0.5,
-  "zeroThrustAltitude": 80000,
+  "zeroThrustAltitude": 90000,
   "minRPM": 1000,
   "maxRPM": 10000,
   "driveRatio": 0.25,
@@ -772,7 +772,27 @@
       -5,
       0
      ]
-    }
+    },
+    "animations": [
+     {
+      "type": "property",
+      "name": "thrust",
+      "value": "altitude",
+      "threshold": 55000,
+      "ratio": -12,
+      "offset": 60000,
+      "fmin": 1
+     },
+     {
+      "type": "property",
+      "name": "afterBurnerThrust",
+      "value": "altitude",
+      "threshold": 55000,
+      "ratio": -18,
+      "offset": 90000,
+      "fmin": 1
+     }
+    ]
    },
    {
     "name": "rightEngine",
@@ -786,7 +806,27 @@
       -5,
       0
      ]
-    }
+    },
+    "animations": [
+     {
+      "type": "property",
+      "name": "thrust",
+      "value": "altitude",
+      "threshold": 55000,
+      "ratio": -12,
+      "offset": 60000,
+      "fmin": 1
+     },
+     {
+      "type": "property",
+      "name": "afterBurnerThrust",
+      "value": "altitude",
+      "threshold": 55000,
+      "ratio": -18,
+      "offset": 90000,
+      "fmin": 1
+     }
+    ]
    },
    {
     "name": "tailHook",
@@ -1718,6 +1758,34 @@
       "name": "liftFactor",
       "value": "flapsValue",
       "ratio": 10
+     }
+    ]
+   },
+   {
+    "name": "machDrag",
+    "type": "airfoil",
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "liftFactor": 0,
+    "dragFactor": 0,
+    "forceDirection": "Y",
+    "points": {
+     "forceSourcePoint": [
+      0,
+      -0.6,
+      0
+     ]
+    },
+    "animations": [
+     {
+      "type": "property",
+      "name": "dragFactor",
+      "value": "mach",
+      "threshold": 1.94,
+      "ratio": 4.5
      }
     ]
    },
