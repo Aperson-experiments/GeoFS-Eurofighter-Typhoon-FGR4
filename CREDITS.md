@@ -10,3 +10,5 @@ refuelling probe panel closed, cockpit rebuilt from the FlightGear panels with n
 January 2027: separate rolling wheels and steering nose wheel, leading edge underside moves with the slats, stronger flaps, ride height, vertical speed and attitude ball fixes (GPLv2).
 
 January 2027: lighter close and far multiplayer models, shadow files, smaller main model file with the same shape, more translucent afterburners (GPLv2).
+
+January 2027: licence notice and full GPLv2 text added to aircraft.json. The GPLv2 covers the model, textures, multiplayer models and shadow files.
